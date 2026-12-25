@@ -1,4 +1,5 @@
 # Al-Moshrif Al-Thaki (The Smart Supervisor)
+المشرف الذكي — منتج جاهز لعبدالإله الديلمي، مساعد عربي لمشرفي مواقع الإنشاءات يحوّل الإملاء والصور الموثقة إلى تقرير يومي يُراجع قبل الحفظ.
 
 Owner: Abdulilah Al-Dailami, Riyadh, Saudi Arabia.
 Public link: https://almoshref-althaki.floot.app/
