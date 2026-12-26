@@ -41,3 +41,6 @@ A ready product, founded and owned by Abdulilah Al-Dailami. It is not described 
 - Source code and internal implementation details.
 - Any real project data, company data or supervisor records.
 - Commercial terms, pricing discussions and unapproved screenshots.
+
+
+Case study / دراسة الحالة: [CASE-STUDY.md](CASE-STUDY.md)
